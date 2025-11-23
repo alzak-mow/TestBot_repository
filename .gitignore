@@ -1,0 +1,7 @@
+/.env
+/.env.dev
+/.env.prod
+.idea/
+venv/
+Deployment_guide.md
+Deplyment_guide.md
